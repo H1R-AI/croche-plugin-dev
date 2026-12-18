@@ -1,0 +1,4 @@
+interface:
+  display_name: "Croche"
+  short_description: "Guide an app to its first Croche reply"
+  default_prompt: "Use $croche-dev to integrate Croche into my app and guide me through setup."

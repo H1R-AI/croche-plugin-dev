@@ -1,0 +1,19 @@
+{
+  "name": "croche-dev",
+  "version": "0.8.1-rc.1",
+  "description": "Build with Croche on the Croche dev Cloud: the Croche connector plus guided SDK setup, CLI workflows, app config, platform integration and troubleshooting.",
+  "author": {
+    "name": "Croche"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Croche Dev",
+    "shortDescription": "Build and debug apps with Croche Runtime.",
+    "longDescription": "Build with Croche on the Croche dev Cloud: the Croche connector plus guided SDK setup, CLI workflows, app config, platform integration and troubleshooting.",
+    "developerName": "Croche",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Use Croche to build or debug my AI application."
+  },
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "croche-plugin-dev",
+  "owner": {
+    "name": "Croche"
+  },
+  "metadata": {
+    "description": "Croche plugins for coding agents: build apps on Croche with its SDK and CLI."
+  },
+  "plugins": [
+    {
+      "name": "croche-dev",
+      "source": "./plugins/croche-dev",
+      "description": "Build with Croche on the Croche dev Cloud: the Croche connector plus guided SDK setup, CLI workflows, app config, platform integration and troubleshooting.",
+      "version": "0.8.1-rc.1"
+    }
+  ]
+}
