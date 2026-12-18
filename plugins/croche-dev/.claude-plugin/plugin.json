@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "croche-dev",
+  "version": "0.8.1-rc.1",
+  "description": "Build with Croche on the Croche dev Cloud: the Croche connector plus guided SDK setup, CLI workflows, app config, platform integration and troubleshooting.",
+  "author": {
+    "name": "Croche"
+  },
+  "skills": [
+    "./skills/croche-dev",
+    "./skills/croche-dev-cli",
+    "./skills/croche-dev-config",
+    "./skills/croche-dev-platforms",
+    "./skills/croche-dev-troubleshoot"
+  ]
+}
